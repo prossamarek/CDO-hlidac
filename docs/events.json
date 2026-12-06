@@ -1,23 +1,7 @@
 {
- "generated_at": "5. 12. 2026 15:25",
+ "generated_at": "6. 12. 2026 15:28",
  "calendar_url": "https://dcs.czechdance.org/calendar",
  "events": [
-  {
-   "id": "1fc1a2acbd",
-   "title": "CDM – MISTROVSTVÍ ČR HIP HOP + POPPING",
-   "url": "",
-   "event_date": "2026-12-05",
-   "reg_open": null,
-   "reg_close": null,
-   "presence_close": null,
-   "region": "",
-   "place": "Sportovní hale Kbely, Toužimská 732, Praha 19",
-   "info": "date: 2026-12-05 registrationSince: 2026-11-24T07:00:00.000+00:00 registrationTill: 2026-11-27T14:00:00.000+00:00 attendanceTill: 2026-12-03T14:00:00.000+00:00 venue: Sportovní hale Kbely, Toužimská 732, Praha 19 name: CDM – MISTROVSTVÍ ČR HIP HOP + POPPING id: 708",
-   "kind": "mcr",
-   "disciplines": [
-    "HH"
-   ]
-  },
   {
    "id": "667366dfda",
    "title": "CDM – HOBBY HIP HOP pohár",
