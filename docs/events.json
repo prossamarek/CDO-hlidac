@@ -1,5 +1,5 @@
 {
- "generated_at": "11. 12. 2026 23:01",
+ "generated_at": "12. 12. 2026 21:47",
  "calendar_url": "https://dcs.czechdance.org/calendar",
  "events": [
   {
@@ -12,7 +12,7 @@
    "presence_close": null,
    "region": "",
    "place": "Sportcentrum SLUNETA, Jateční 1026, Klíše, 400 01 Ústí nad Labem",
-   "info": "date: 2026-12-12 registrationSince: 2026-12-01T07:00:00.000+00:00 registrationTill: 2026-12-04T14:00:00.000+00:00 attendanceTill: 2026-12-10T14:00:00.000+00:00 venue: Sportcentrum SLUNETA, Jateční 1026, Klíše, 400 01 Ústí nad Labem name: CDM – MISTROVSTVÍ ČR DISCO DANCE - SÓLO, MS + DUO MINI, DVK id: 711",
+   "info": "date: 2026-12-12 venue: Sportcentrum SLUNETA, Jateční 1026, Klíše, 400 01 Ústí nad Labem registrationSince: 2026-12-01T07:00:00.000+00:00 registrationTill: 2026-12-04T14:00:00.000+00:00 attendanceTill: 2026-12-10T14:00:00.000+00:00 name: CDM – MISTROVSTVÍ ČR DISCO DANCE - SÓLO, MS + DUO MINI, DVK id: 711",
    "kind": "mcr",
    "disciplines": [
     "DD"
@@ -28,7 +28,7 @@
    "presence_close": null,
    "region": "",
    "place": "Sportcentrum SLUNETA, Jateční 1026, Klíše, 400 01 Ústí nad Labem",
-   "info": "date: 2026-12-13 registrationSince: 2026-11-16T07:00:00.000+00:00 registrationTill: 2026-12-04T14:00:00.000+00:00 attendanceTill: 2026-12-10T14:00:00.000+00:00 venue: Sportcentrum SLUNETA, Jateční 1026, Klíše, 400 01 Ústí nad Labem name: CDM – ART /3/ + DISCO SLOW /3/ id: 712",
+   "info": "date: 2026-12-13 venue: Sportcentrum SLUNETA, Jateční 1026, Klíše, 400 01 Ústí nad Labem registrationSince: 2026-11-16T07:00:00.000+00:00 registrationTill: 2026-12-04T14:00:00.000+00:00 attendanceTill: 2026-12-10T14:00:00.000+00:00 name: CDM – ART /3/ + DISCO SLOW /3/ id: 712",
    "kind": "soutez",
    "disciplines": [
     "DD",
@@ -45,7 +45,7 @@
    "presence_close": null,
    "region": "",
    "place": "Sportcentrum SLUNETA, Jateční 1026, Klíše, 400 01 Ústí nad Labem",
-   "info": "date: 2026-12-13 registrationSince: 2026-12-01T07:00:00.000+00:00 registrationTill: 2026-12-04T14:00:00.000+00:00 attendanceTill: 2026-12-10T14:00:00.000+00:00 venue: Sportcentrum SLUNETA, Jateční 1026, Klíše, 400 01 Ústí nad Labem name: CDM – MISTROVSTVÍ ČR DISCO DANCE - DUO JVK, HVK id: 776",
+   "info": "date: 2026-12-13 venue: Sportcentrum SLUNETA, Jateční 1026, Klíše, 400 01 Ústí nad Labem registrationSince: 2026-12-01T07:00:00.000+00:00 registrationTill: 2026-12-04T14:00:00.000+00:00 attendanceTill: 2026-12-10T14:00:00.000+00:00 name: CDM – MISTROVSTVÍ ČR DISCO DANCE - DUO JVK, HVK id: 776",
    "kind": "mcr",
    "disciplines": [
     "DD"
